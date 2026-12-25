@@ -1,0 +1,11 @@
+langgraph>=1,<2
+langchain>=1,<2
+langchain-openai>=1,<2
+openai-agents
+mcp>=1,<2
+fastapi
+uvicorn
+httpx
+python-dotenv
+requests
+grandalf

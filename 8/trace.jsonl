@@ -1,0 +1,35 @@
+{"run": "chain", "kind": "llm", "agent": "Researcher", "name": "model", "dur_s": 2.82, "tok_in": 617, "tok_out": 816, "cost": 0.3682}
+{"run": "chain", "kind": "tool", "agent": "Researcher", "name": "search_publications", "dur_s": 1.17, "chars": 4741}
+{"run": "chain", "kind": "llm", "agent": "Researcher", "name": "model", "dur_s": 1.04, "tok_in": 1895, "tok_out": 176, "cost": 0.4318}
+{"run": "chain", "kind": "tool", "agent": "Researcher", "name": "search_publications", "dur_s": 2.12, "chars": 3266}
+{"run": "chain", "kind": "llm", "agent": "Researcher", "name": "model", "dur_s": 1.64, "tok_in": 2773, "tok_out": 346, "cost": 0.6584}
+{"run": "chain", "kind": "tool", "agent": "Researcher", "name": "search_publications", "dur_s": 1.26, "chars": 4859}
+{"run": "chain", "kind": "llm", "agent": "Researcher", "name": "model", "dur_s": 0.62, "tok_in": 4003, "tok_out": 48, "cost": 0.815}
+{"run": "chain", "kind": "tool", "agent": "Researcher", "name": "search_preprints", "dur_s": 0.83, "chars": 2895}
+{"run": "chain", "kind": "llm", "agent": "Researcher", "name": "model", "dur_s": 40.59, "tok_in": 4262, "tok_out": 4892, "cost": 2.32}
+{"run": "chain", "kind": "llm", "agent": "Analyst", "name": "model", "dur_s": 10.99, "tok_in": 763, "tok_out": 2239, "cost": 0.8243}
+{"run": "chain", "kind": "llm", "agent": "Writer", "name": "model", "dur_s": 25.5, "tok_in": 679, "tok_out": 4320, "cost": 1.4318}
+{"run": "editor", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 2.38, "tok_in": 558, "tok_out": 351, "cost": 0.2169}
+{"run": "editor", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 66.49, "chars": 1704}
+{"run": "editor", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 8.05, "tok_in": 1095, "tok_out": 831, "cost": 0.4683}
+{"run": "editor", "kind": "tool", "agent": "Editor", "name": "assess_evidence", "dur_s": 16.03, "chars": 204}
+{"run": "editor", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 3.24, "tok_in": 1505, "tok_out": 475, "cost": 0.4435}
+{"run": "editor", "kind": "tool", "agent": "Editor", "name": "write_report", "dur_s": 28.26, "chars": 1680}
+{"run": "editor", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 7.58, "tok_in": 2391, "tok_out": 1381, "cost": 0.8925}
+{"run": "coordinator", "kind": "llm", "agent": "Coordinator", "name": "model", "dur_s": 3.75, "tok_in": 489, "tok_out": 279, "cost": 0.1815}
+{"run": "coordinator", "kind": "handoff", "agent": "Coordinator", "name": "Editor", "dur_s": 0.0}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 2.82, "tok_in": 597, "tok_out": 261, "cost": 0.1977}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 57.69, "chars": 593}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 3.52, "tok_in": 816, "tok_out": 362, "cost": 0.2718}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "write_report", "dur_s": 21.93, "chars": 1418}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 7.81, "tok_in": 1283, "tok_out": 848, "cost": 0.511}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 20.81, "chars": 471}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 133.4, "tok_in": 1461, "tok_out": 11456, "cost": 3.729}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "assess_evidence", "dur_s": 10.84, "chars": 75}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 105.78, "tok_in": 1619, "tok_out": 7498, "cost": 2.5732}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 84.33, "chars": 2409}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 8.14, "tok_in": 2347, "tok_out": 769, "cost": 0.7001}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 43.17, "chars": 422}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 78.94, "tok_in": 2494, "tok_out": 7968, "cost": 2.8892}
+{"run": "coordinator", "kind": "tool", "agent": "Editor", "name": "find_evidence", "dur_s": 49.74, "chars": 41}
+{"run": "coordinator", "kind": "llm", "agent": "Editor", "name": "model", "dur_s": 47.89, "tok_in": 2565, "tok_out": 4100, "cost": 1.743}

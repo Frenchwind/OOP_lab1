@@ -1,0 +1,14 @@
+{"t": 9.11, "kind": "llm", "step": 0, "tok_in": 559, "tok_out": 1548}
+{"t": 10.39, "kind": "tool", "name": "search_publications", "dur_s": 1.28, "chars": 3024}
+{"t": 11.61, "kind": "tool", "name": "search_publications", "dur_s": 1.22, "chars": 3024}
+{"t": 12.46, "kind": "tool", "name": "search_publications", "dur_s": 0.85, "chars": 3024}
+{"t": 16.72, "kind": "llm", "step": 1, "tok_in": 4335, "tok_out": 738}
+{"t": 17.46, "kind": "tool", "name": "check_doi", "dur_s": 0.73, "chars": 4}
+{"t": 18.19, "kind": "tool", "name": "check_doi", "dur_s": 0.73, "chars": 4}
+{"t": 18.92, "kind": "tool", "name": "check_doi", "dur_s": 0.73, "chars": 4}
+{"t": 19.58, "kind": "tool", "name": "check_doi", "dur_s": 0.66, "chars": 4}
+{"t": 20.33, "kind": "tool", "name": "check_doi", "dur_s": 0.75, "chars": 4}
+{"t": 28.63, "kind": "llm", "step": 2, "tok_in": 5113, "tok_out": 1271}
+{"t": 36.39, "kind": "denied", "tool": "save_report"}
+{"t": 36.39, "kind": "tool", "name": "save_report", "dur_s": 7.76, "chars": 61}
+{"t": 41.59, "kind": "llm", "step": 3, "tok_in": 6418, "tok_out": 602}
